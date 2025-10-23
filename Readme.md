@@ -6,7 +6,7 @@
 
 This project is an **AI chatbot** designed for the **Police Khidmat Markaz**, helping users access verified information about services such as license renewal, character certificates, and vehicle verification.
 
-The chatbot extracts data from the official website, generates embeddings using an **LLM**, and uses **OpenAI** to answer user queries based on that extracted context.
+The chatbot used the extracted data, generates embeddings using an **LLM**, and uses **OpenAI** to answer user queries based on that extracted context.
 The model was developed and tested inside a **Jupyter Notebook (`.ipynb`)**.
 
 ---
